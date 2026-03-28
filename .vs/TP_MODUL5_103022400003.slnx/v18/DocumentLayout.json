@@ -3,8 +3,12 @@
   "WorkspaceRootPath": "E:\\Tugas\\Tugas Pendahuluan KPL\\TP_MODUL5_103022400003\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E55CECC2-F799-4293-B8C3-7AB2459F3700}|TP_MODUL5_103022400003\\TP_MODUL5_103022400003.csproj|e:\\tugas\\tugas pendahuluan kpl\\tp_modul5_103022400003\\tp_modul5_103022400003\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E55CECC2-F799-4293-B8C3-7AB2459F3700}|TP_MODUL5_103022400003\\TP_MODUL5_103022400003.csproj|solutionrelative:tp_modul5_103022400003\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{980DBB1D-6D01-C8B4-FB53-E9843C296279}|TP_MODUL5_103022400003\\TP_MODUL5_103022400003.csproj|e:\\tugas\\tugas pendahuluan kpl\\tp_modul5_103022400003\\tp_modul5_103022400003\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{980DBB1D-6D01-C8B4-FB53-E9843C296279}|TP_MODUL5_103022400003\\TP_MODUL5_103022400003.csproj|solutionrelative:tp_modul5_103022400003\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{980DBB1D-6D01-C8B4-FB53-E9843C296279}|TP_MODUL5_103022400003\\TP_MODUL5_103022400003.csproj|e:\\tugas\\tugas pendahuluan kpl\\tp_modul5_103022400003\\tp_modul5_103022400003\\datageneric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{980DBB1D-6D01-C8B4-FB53-E9843C296279}|TP_MODUL5_103022400003\\TP_MODUL5_103022400003.csproj|solutionrelative:tp_modul5_103022400003\\datageneric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,8 +18,21 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataGeneric.cs",
+              "DocumentMoniker": "E:\\Tugas\\Tugas Pendahuluan KPL\\TP_MODUL5_103022400003\\TP_MODUL5_103022400003\\DataGeneric.cs",
+              "RelativeDocumentMoniker": "TP_MODUL5_103022400003\\DataGeneric.cs",
+              "ToolTip": "E:\\Tugas\\Tugas Pendahuluan KPL\\TP_MODUL5_103022400003\\TP_MODUL5_103022400003\\DataGeneric.cs",
+              "RelativeToolTip": "TP_MODUL5_103022400003\\DataGeneric.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T15:10:12.809Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -24,7 +41,7 @@
               "RelativeDocumentMoniker": "TP_MODUL5_103022400003\\Program.cs",
               "ToolTip": "E:\\Tugas\\Tugas Pendahuluan KPL\\TP_MODUL5_103022400003\\TP_MODUL5_103022400003\\Program.cs",
               "RelativeToolTip": "TP_MODUL5_103022400003\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-28T14:57:59.576Z",
               "EditorCaption": ""
